@@ -1,0 +1,9 @@
+<Project>
+  <!-- Written by the Reqnroll IDE extension (issue #741): connects this project to the Reqnroll
+       Microsoft.Testing.Platform test-outcome reporter. Project-local and inert when the extension
+       is not installed. Opt out with <ReqnrollIdeSupportDisableMtpReporter>true</ReqnrollIdeSupportDisableMtpReporter>. -->
+  <PropertyGroup>
+    <_ReqnrollIdeMtpReporterBundle>C:\Users\popad\AppData\Local\Microsoft\VisualStudio\18.0_2e8c6774\Extensions\s25ho4fy.lmx\MtpReporter\Reqnroll.IdeSupport.TestReporter.MTP.targets</_ReqnrollIdeMtpReporterBundle>
+  </PropertyGroup>
+  <Import Project="$(_ReqnrollIdeMtpReporterBundle)" Condition="Exists('$(_ReqnrollIdeMtpReporterBundle)')" />
+</Project>

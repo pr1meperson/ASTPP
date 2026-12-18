@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|c:\\users\\popad\\source\\repos\\lab3_apitesting\\lab3_apitesting\\stepdefinitions\\restfulbookersteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|solutionrelative:lab3_apitesting\\stepdefinitions\\restfulbookersteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|c:\\users\\popad\\source\\repos\\lab3_apitesting\\lab3_apitesting\\models\\bookingmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|solutionrelative:lab3_apitesting\\models\\bookingmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|c:\\users\\popad\\source\\repos\\lab3_apitesting\\lab3_apitesting\\stepdefinitions\\currencysteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|solutionrelative:lab3_apitesting\\stepdefinitions\\currencysteps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|c:\\users\\popad\\source\\repos\\lab3_apitesting\\lab3_apitesting\\features\\currency.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|solutionrelative:lab3_apitesting\\features\\currency.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|c:\\users\\popad\\source\\repos\\lab3_apitesting\\lab3_apitesting\\features\\currency.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|solutionrelative:lab3_apitesting\\features\\currency.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|c:\\users\\popad\\source\\repos\\lab3_apitesting\\lab3_apitesting\\features\\restfulbooker.feature||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|solutionrelative:lab3_apitesting\\features\\restfulbooker.feature||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|c:\\users\\popad\\source\\repos\\lab3_apitesting\\lab3_apitesting\\features\\restfulbooker.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26EBEF1B-CCC6-FB0C-CEA5-6AE552BF1979}|Lab3_ApiTesting\\Lab3_ApiTesting.csproj|solutionrelative:lab3_apitesting\\features\\restfulbooker.feature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RestfulBookerSteps.cs",
+              "DocumentMoniker": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\StepDefinitions\\RestfulBookerSteps.cs",
+              "RelativeDocumentMoniker": "Lab3_ApiTesting\\StepDefinitions\\RestfulBookerSteps.cs",
+              "ToolTip": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\StepDefinitions\\RestfulBookerSteps.cs",
+              "RelativeToolTip": "Lab3_ApiTesting\\StepDefinitions\\RestfulBookerSteps.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T12:37:01.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CurrencySteps.cs",
+              "DocumentMoniker": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\StepDefinitions\\CurrencySteps.cs",
+              "RelativeDocumentMoniker": "Lab3_ApiTesting\\StepDefinitions\\CurrencySteps.cs",
+              "ToolTip": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\StepDefinitions\\CurrencySteps.cs",
+              "RelativeToolTip": "Lab3_ApiTesting\\StepDefinitions\\CurrencySteps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:47:26.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RestfulBooker.feature",
+              "DocumentMoniker": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\Features\\RestfulBooker.feature",
+              "RelativeDocumentMoniker": "Lab3_ApiTesting\\Features\\RestfulBooker.feature",
+              "ToolTip": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\Features\\RestfulBooker.feature",
+              "RelativeToolTip": "Lab3_ApiTesting\\Features\\RestfulBooker.feature",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwCMAAAAsAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPtSURBVDhPdZTLb1RVHMc/59x75965M3Q6M31RYaBprVAgGDFUEQiIgroBV0JcmLjwsZIYXbnWP8CNe6NREiWEkJBAIo9EUwpINaANIW3pAzptmemUuXfmPo8LZvpK/K5Ozvn9Pud7zu\u002BXn\u002BD/9FU2yc7ERqAAdAAxMItiirt\u002BkW/K9fUpKKXEmo23gS9kiuHMfjr0Y9hydwNmNiLqKB5Ti\u002B8wEV7gu8ptFuLaaoS2vHrFlByze\u002Bg1j6OZH6DLAwLxghRyo0LlQeQ0obUJIbqUQYGs7KNV\u002BuxIlLBklelwHfBNu4s99hEqxococTCl27mBln6jJ71FVAOXjXYnu1sHhKWZiQWvlEOKXgpGmj7jMUtxkRHfWwG2ScFL5kEKxingiERqXVYHJwsnONy5j0l3hsH8Ht4rHEcpuFX\u002BC0ACW4EKs\u002BE0E\u002BEjHIUE4NOMzaB1CDgskKJFTxOoEEtLssUusCszwL62l9mgpwnVs6c1ZABH2W/t57MMADoAphhAFz2WtNLPb\u002BgRn2/7hBl3lofONL/P3\u002BBhbYYJd5JYKcaqD5uwZkE3gehDkAeePHMIvUB7RKQFKkAg6E52Ug4qDJfvMFad4GZphKEnt5lyZ5rAppIoOojZROMfAHKAHcQh816J4YU/KdbnqYYO1dDBCV3K/iJB7NNm5uhL99CWyKOJ5ZqmgLbVQAAEAhAEKmQxqOAEDrGKkQgkkqzZymvtezm15V0OtA9ia8lmqmx\u002BXxM4Bzi2nmRHpp/T/R/xRudBtqYLZPQMGaOFvJnFEhabk92803WE0/0fkzOzTWANKLPcNq8nJTltj1Jqey3yRLE\u002Bx7W5ITbbz3Go/VUSusne/IscaB/kaehw4dElhksj3K2M4sd\u002BCGqIcnyW32rOM4fXapOMB/\u002BEKpye8xY4P3OJ4dIdbD3JQGs/hjRIaSl2ZbYjkVyZ\u002B4PLs1dxQhdgmrHgAddqpRWHY6FHQbfoNfIK1VOP60ZCGqI72YUbu1yfG6ISLJHWU4y7k9yt/Es9ritQIair3PQv8qtzn1W9BO\u002BnWzhqv4UhvkSwA0hY0hKalMIJXQSShJYgVhFBHKjG9Cnix19zqfYLP1bnVxwCTIYBTjzLLvNeo0lbIxXZQRw2CqeIVUSkIhqwCvAtZ6oXuVybwVNqLdBTisWoTjleYJs5jsaDRuUMoH05DjzgPr76gTPVs9yoj1OK/ebhChDAUYpi6KGLKcaDCSRLZLUssBNwgSlgiCfRea7XznLZfUBJeasRa4E07v/bV4z4VTr0OtsS6cZUGQV1hXL8M7f8c3z/9BEe0fr0tRN7vU5uyHAitRnoBkYRUZFzrsdPzvrIZf0HlF2bQabSBKQAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-11-24T18:50:31.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Currency.feature",
+              "DocumentMoniker": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\Features\\Currency.feature",
+              "RelativeDocumentMoniker": "Lab3_ApiTesting\\Features\\Currency.feature",
+              "ToolTip": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\Features\\Currency.feature",
+              "RelativeToolTip": "Lab3_ApiTesting\\Features\\Currency.feature",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPtSURBVDhPdZTLb1RVHMc/59x75965M3Q6M31RYaBprVAgGDFUEQiIgroBV0JcmLjwsZIYXbnWP8CNe6NREiWEkJBAIo9EUwpINaANIW3pAzptmemUuXfmPo8LZvpK/K5Ozvn9Pud7zu\u002BXn\u002BD/9FU2yc7ERqAAdAAxMItiirt\u002BkW/K9fUpKKXEmo23gS9kiuHMfjr0Y9hydwNmNiLqKB5Ti\u002B8wEV7gu8ptFuLaaoS2vHrFlByze\u002Bg1j6OZH6DLAwLxghRyo0LlQeQ0obUJIbqUQYGs7KNV\u002BuxIlLBklelwHfBNu4s99hEqxococTCl27mBln6jJ71FVAOXjXYnu1sHhKWZiQWvlEOKXgpGmj7jMUtxkRHfWwG2ScFL5kEKxingiERqXVYHJwsnONy5j0l3hsH8Ht4rHEcpuFX\u002BC0ACW4EKs\u002BE0E\u002BEjHIUE4NOMzaB1CDgskKJFTxOoEEtLssUusCszwL62l9mgpwnVs6c1ZABH2W/t57MMADoAphhAFz2WtNLPb\u002BgRn2/7hBl3lofONL/P3\u002BBhbYYJd5JYKcaqD5uwZkE3gehDkAeePHMIvUB7RKQFKkAg6E52Ug4qDJfvMFad4GZphKEnt5lyZ5rAppIoOojZROMfAHKAHcQh816J4YU/KdbnqYYO1dDBCV3K/iJB7NNm5uhL99CWyKOJ5ZqmgLbVQAAEAhAEKmQxqOAEDrGKkQgkkqzZymvtezm15V0OtA9ia8lmqmx\u002BXxM4Bzi2nmRHpp/T/R/xRudBtqYLZPQMGaOFvJnFEhabk92803WE0/0fkzOzTWANKLPcNq8nJTltj1Jqey3yRLE\u002Bx7W5ITbbz3Go/VUSusne/IscaB/kaehw4dElhksj3K2M4sd\u002BCGqIcnyW32rOM4fXapOMB/\u002BEKpye8xY4P3OJ4dIdbD3JQGs/hjRIaSl2ZbYjkVyZ\u002B4PLs1dxQhdgmrHgAddqpRWHY6FHQbfoNfIK1VOP60ZCGqI72YUbu1yfG6ISLJHWU4y7k9yt/Es9ritQIair3PQv8qtzn1W9BO\u002BnWzhqv4UhvkSwA0hY0hKalMIJXQSShJYgVhFBHKjG9Cnix19zqfYLP1bnVxwCTIYBTjzLLvNeo0lbIxXZQRw2CqeIVUSkIhqwCvAtZ6oXuVybwVNqLdBTisWoTjleYJs5jsaDRuUMoH05DjzgPr76gTPVs9yoj1OK/ebhChDAUYpi6KGLKcaDCSRLZLUssBNwgSlgiCfRea7XznLZfUBJeasRa4E07v/bV4z4VTr0OtsS6cZUGQV1hXL8M7f8c3z/9BEe0fr0tRN7vU5uyHAitRnoBkYRUZFzrsdPzvrIZf0HlF2bQabSBKQAAAAASUVORK5CYII=",
+              "WhenOpened": "2026-11-24T18:50:20.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BookingModels.cs",
+              "DocumentMoniker": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\Models\\BookingModels.cs",
+              "RelativeDocumentMoniker": "Lab3_ApiTesting\\Models\\BookingModels.cs",
+              "ToolTip": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\Models\\BookingModels.cs",
+              "RelativeToolTip": "Lab3_ApiTesting\\Models\\BookingModels.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T12:34:24.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RestfulBooker.feature.cs",
+              "DocumentMoniker": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\Features\\RestfulBooker.feature.cs",
+              "RelativeDocumentMoniker": "Lab3_ApiTesting\\Features\\RestfulBooker.feature.cs",
+              "ToolTip": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\Features\\RestfulBooker.feature.cs",
+              "RelativeToolTip": "Lab3_ApiTesting\\Features\\RestfulBooker.feature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T07:47:43.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Currency.feature.cs",
+              "DocumentMoniker": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\Features\\Currency.feature.cs",
+              "RelativeDocumentMoniker": "Lab3_ApiTesting\\Features\\Currency.feature.cs",
+              "ToolTip": "C:\\Users\\popad\\source\\repos\\Lab3_ApiTesting\\Lab3_ApiTesting\\Features\\Currency.feature.cs",
+              "RelativeToolTip": "Lab3_ApiTesting\\Features\\Currency.feature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:34:34.239Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
